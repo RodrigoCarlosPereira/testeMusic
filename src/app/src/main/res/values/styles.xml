@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.TomAoVivo" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#E96A11</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#E8E8E8</item>
+        <item name="android:statusBarColor">#E8E8E8</item>
+    </style>
+</resources>
+
